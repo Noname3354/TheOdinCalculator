@@ -1,0 +1,30 @@
+#buttons {
+  display: flex;
+  flex-wrap: wrap;
+  width:260px ;
+  gap: 5px ;
+  margin-top: 5px;
+}
+#display {
+  width: 250px ;
+  height: 80px;   
+  background:#afa2a2 ;
+  border: 1px solid rgb(0, 0, 0);
+  
+}
+.number {
+height: 50px;
+width: 50px;
+}
+.operator{
+height: 50px;
+width: 50px;
+}
+#clear {
+height: 50px;
+width: 50px;
+}
+#equal {
+height: 50px;
+width: 50px;
+}
